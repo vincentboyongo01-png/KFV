@@ -1,0 +1,11 @@
+:root{--navy:#102b46;--blue:#145b88;--gold:#f1bd36;--bg:#f3f6f8;--ink:#203040}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:white;padding:16px max(5vw,20px);display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 2px 12px #142b4412;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy)}.brand small{display:block;color:#637487}.logo{width:58px;height:58px;object-fit:contain;border-radius:8px}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--navy);text-decoration:none;font-size:14px;font-weight:bold}
+.hero{padding:85px max(8vw,24px);background:linear-gradient(120deg,#102b46,#17618b);color:white}
+.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:12px 0}.hero p{max-width:670px}.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;font-size:12px}.cta,button{display:inline-block;background:var(--gold);color:#172c40;padding:13px 20px;border:0;border-radius:6px;font-weight:bold;text-decoration:none;cursor:pointer}
+main{max-width:1050px;margin:auto;padding:25px 20px}.intro,.panel{background:white;padding:28px;border-radius:12px;margin:22px 0;box-shadow:0 5px 24px #132c4210}.panel h2,.intro h2{color:var(--navy);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}label{display:block;font-weight:bold;font-size:14px;margin:12px 0}input,select,textarea{display:block;width:100%;padding:12px;border:1px solid #cbd5df;border-radius:6px;margin-top:6px;font:inherit;background:#fff}textarea{min-height:110px;resize:vertical}.notice{font-size:13px;color:#6a4b13;background:#fff7df;padding:12px;border-radius:6px}.result{margin-top:14px;overflow-wrap:anywhere}.result:empty{display:none}.result pre{white-space:pre-wrap;background:#edf3f7;padding:14px;border-radius:7px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stats div{background:#e5edf3;padding:20px;border-radius:9px}.stats b,.stats span{display:block}.stats b{color:var(--blue)}footer{background:var(--navy);color:white;text-align:center;padding:28px;margin-top:35px}
+@media(max-width:650px){.grid,.stats{grid-template-columns:1fr}header{align-items:flex-start}nav{gap:10px}}

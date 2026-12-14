@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KFV — Kinshasa Face à la Vérité</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand"><img class="logo" src="images/logo-kfv.png" alt="Logo KFV"><div><b>KINSHASA FACE À LA VÉRITÉ</b><small>Informer · Signaler · Suivre</small></div></div>
+<nav><a href="#mission">Notre mission</a><a href="#signaler">Signaler</a><a href="#suivi">Suivre un dossier</a><a href="#service">Service National</a></nav></header>
+<section class="hero"><p class="eyebrow">GOUVERNANCE CITOYENNE · INNOVATION NUMÉRIQUE</p><h1>Un problème documenté<br>ne doit plus rester invisible.</h1>
+<p>KFV facilite le signalement des problèmes urbains, leur orientation vers les services compétents et le suivi des réponses.</p><a class="cta" href="#signaler">Faire un signalement</a></section>
+<main>
+<section id="mission" class="intro"><h2>La voix des citoyens, la responsabilité des institutions.</h2><p>KFV est un programme citoyen de documentation et de suivi. Il ne remplace ni les autorités ni les services d'urgence et ne garantit pas à lui seul une intervention.</p></section>
+<section id="signaler" class="panel"><h2>Signaler un problème</h2><form id="reportForm">
+<div class="grid"><label>Catégorie<select name="category" required><option value="">Choisir</option><option>Voirie</option><option>Eau / REGIDESO</option><option>Électricité / SNEL</option><option>Déchets et assainissement</option><option>Éclairage public</option><option>Autre service public</option></select></label>
+<label>Service concerné<select name="service" required><option value="">Choisir</option><option>SNEL</option><option>REGIDESO</option><option>Police</option><option>Gouvernement provincial</option><option>Service National</option><option>À orienter par KFV</option></select></label>
+<label>Commune<input name="commune" required placeholder="Ex. : Maluku"></label><label>Quartier / zone<input name="quartier" required></label></div>
+<label>Description<textarea name="description" minlength="10" maxlength="3000" required placeholder="Décrivez le problème sans publier de données personnelles..."></textarea></label>
+<p class="notice">Ne renseignez pas de numéro personnel, mot de passe ou information sensible. En cas d'urgence, contactez directement les services d'urgence compétents.</p>
+<button>Envoyer le signalement</button></form><div id="reportResult" class="result" aria-live="polite"></div></section>
+<section id="suivi" class="panel"><h2>Suivre un dossier privé</h2><form id="trackForm"><div class="grid"><label>Référence KFV<input name="ref" required placeholder="KFV-XXXXXXXX"></label><label>Code privé<input name="code" required></label></div><button>Consulter le statut</button></form><div id="trackResult" class="result" aria-live="polite"></div></section>
+<section id="service" class="intro"><h2>Coordination du Service National</h2><p>Le module envisagé permettra de planifier des missions mixtes par commune : équipes, responsables, zones, tâches de nettoyage, assainissement et entretien des routes. Les missions, comptes rendus et évaluations citoyennes seront suivis dans un espace réservé aux agents habilités.</p></section>
+<section class="stats"><div><b>Transparence</b><span>Suivi des étapes et des réponses</span></div><div><b>Participation</b><span>La population documente les besoins</span></div><div><b>Coordination</b><span>Des données utiles à la décision</span></div></section>
+</main><footer><b>KFV — Kinshasa Face à la Vérité</b><p>Prototype de démonstration — non encore connecté aux administrations.</p></footer>
+<script src="app.js"></script></body></html>
